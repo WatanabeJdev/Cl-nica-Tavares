@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Tecnologia odontologica digital">
+  <rect width="1200" height="900" fill="#eef7f5"/>
+  <rect x="115" y="110" width="615" height="470" rx="34" fill="#ffffff"/>
+  <rect x="160" y="160" width="520" height="310" rx="18" fill="#1f2f36"/>
+  <path d="M245 330c55-112 294-112 348 0-35 82-310 82-348 0z" fill="#d9e3df"/>
+  <path d="M305 325c44 38 181 38 226 0" fill="none" stroke="#2f9b91" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="845" cy="292" r="118" fill="#166a86"/>
+  <path d="M790 292h110M845 237v110" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+  <rect x="210" y="650" width="725" height="58" rx="29" fill="#c8a862"/>
+  <rect x="210" y="742" width="520" height="38" rx="19" fill="#d9e3df"/>
+</svg>

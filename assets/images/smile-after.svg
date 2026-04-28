@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Sorriso depois do tratamento">
+  <defs>
+    <linearGradient id="skin2" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#dfa889"/>
+      <stop offset="1" stop-color="#bf8068"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#skin2)"/>
+  <path d="M170 370c158 194 704 198 860 0 32 187-158 325-430 325-274 0-458-138-430-325z" fill="#8c3b48"/>
+  <path d="M260 390c130 108 555 108 684 0-28 166-146 245-344 245-198 0-314-79-340-245z" fill="#ffffff"/>
+  <g fill="#fff" stroke="#e5e8e7" stroke-width="4">
+    <path d="M270 399c45 32 91 51 139 63l-6 125c-55-12-101-35-139-72z"/>
+    <path d="M409 462c55 12 111 17 168 17v140c-60 0-117-7-171-22z"/>
+    <path d="M577 479c57 0 113-5 168-17l5 135c-54 15-111 22-173 22z"/>
+    <path d="M745 462c75-16 138-40 192-74-5 52-35 97-88 134-31 22-64 39-99 50z"/>
+  </g>
+  <path d="M272 386c142 112 518 112 660 0" fill="none" stroke="#71333b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M330 520c124 54 422 57 548 0" fill="none" stroke="#e4e6e3" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+  <text x="70" y="95" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="700">DEPOIS</text>
+</svg>

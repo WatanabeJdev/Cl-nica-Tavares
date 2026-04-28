@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 950" role="img" aria-label="Dentista">
+  <rect width="760" height="950" fill="#f0f6f4"/>
+  <circle cx="380" cy="250" r="124" fill="#c98f72"/>
+  <path d="M248 232c22-105 82-152 164-141 73 10 111 62 104 141-69-42-158-44-268 0z" fill="#47362f"/>
+  <path d="M145 950V540c26-112 105-170 235-170 130 0 209 58 235 170v410z" fill="#1f2f36"/>
+  <path d="M314 298c43 27 88 27 132 0-12 35-34 53-66 53s-54-18-66-53z" fill="#fff"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Sorriso antes do tratamento">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#d99f82"/>
+      <stop offset="1" stop-color="#b97860"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#skin)"/>
+  <path d="M180 385c145 165 685 170 840 0 28 165-143 292-421 292-275 0-444-128-419-292z" fill="#8b3f47"/>
+  <path d="M278 415c108 78 537 82 646 0-36 138-120 199-322 199-204 0-292-62-324-199z" fill="#f6efe1"/>
+  <g fill="#e7ddc6" stroke="#c8bda7" stroke-width="5">
+    <path d="M295 423c42 24 85 33 128 39l-8 106c-51-8-92-25-126-55z"/>
+    <path d="M424 462c55 8 105 9 151 7l-3 116c-57 4-106 0-152-10z"/>
+    <path d="M575 469c51-2 104-5 154-14l7 116c-48 11-103 15-165 14z"/>
+    <path d="M730 455c73-13 128-29 181-41-11 42-37 82-79 111-30 21-61 34-95 42z"/>
+  </g>
+  <path d="M293 405c122 81 500 84 626 0" fill="none" stroke="#71333b" stroke-width="20" stroke-linecap="round"/>
+  <text x="70" y="95" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="700">ANTES</text>
+</svg>
